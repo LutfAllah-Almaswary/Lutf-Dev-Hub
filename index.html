@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي الشخصي</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">مبدع الويب</div>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#projects">أهدافي</a></li>
+                <li><a href="#contact">تواصل معي</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>مرحباً، أنا لطف الله  مصمم ومطور ويب </h1>
+        <p>أقوم بتحويل الأفكار إلى واقع رقمي جميل وبسيط.</p>
+    </section>
+
+    <section id="projects">
+        <h2 style="text-align: center;"> أهدافي في هذا الكورس</h2>
+        <div class="grid">
+            <div class="card" data-aos="fade-up">
+                <p> الاحترافيه في تصميم وتطوير الويب</p>
+                </div>
+            <div class="card" data-aos="fade-up"> بناء مواقع وربطها مع تطبيقات الموبايل مثل هنقرسيشن وكيتا وغيرها</div>
+            <div class="card" data-aos="fade-up"> أن أكون من افضل المبرمجين على مستوى العالم وليس الشرق الاوسط فقط</div>
+        </div>
+    </section>
+    <section id="contact" class="contact-section">
+    <h2>تواصل معي</h2>
+    <form class="contact-form">
+        <input type="text" placeholder="الاسم الكامل" required>
+        <input type="email" placeholder="البريد الإلكتروني" required>
+        <textarea placeholder="رسالتك هنا..." rows="5"></textarea>
+        <button type="submit">إرسال الرسالة</button>
+    </form>
+</section>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+</body>
+</html>

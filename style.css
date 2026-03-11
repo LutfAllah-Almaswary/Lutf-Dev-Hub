@@ -1,0 +1,133 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #4eb3e2;
+    color: #fff;
+    padding: 1rem 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li { margin: 0 15px; }
+
+nav ul li a { color: white; text-decoration: none; }
+
+.hero {
+    height: 400px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('photo2.jpg');
+    background-size: cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+/* تنسيق قسم التواصل */
+.contact-section {
+    padding: 50px 20px;
+    background: #fff;
+    text-align: center;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+.contact-form button {
+    padding: 12px;
+    background-color: #4aa7f3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #555;
+}
+
+/* --- الاستجابة للهواتف (Responsive Design) --- */
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column; /* تحويل القائمة لتصبح عمودية في الهواتف */
+    }
+
+    nav ul {
+        padding: 0;
+        margin-top: 10px;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem; /* تصغير الخط في الشاشات الصغيرة */
+    }
+
+    .grid {
+        grid-template-columns: 1fr; /* عرض مشروع واحد فقط في الصف الواحد */
+    }
+}
+/* تعريف الحركة */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* تطبيق الحركة على النصوص في الـ Hero */
+.hero h1, .hero p {
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+/* تأخير بسيط لنص الوصف ليظهر بعد العنوان */
+.hero p {
+    animation-delay: 0.5s;
+    opacity: 0; /* يبدأ مخفياً حتى تعمل الحركة */
+}
+
